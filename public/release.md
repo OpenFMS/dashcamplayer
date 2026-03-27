@@ -1,5 +1,23 @@
 # Release Notes
 
+## v1.2.1 (2026-03-27)
+
+### New Features
+1. Fix long loading time for single video playback on low-performance PCs
+2. Add "Loading" prompt for video loading
+3. Add play/pause button in player center
+4. Fix memory leak
+5. Change lat/lng display format
+
+<!-- 1. 解决低性能电脑单路播放视频加载时间太长的问题
+2. 视频加载增加“加载中”提示
+3. 播放器中间增加开始/暂停按钮操作
+4. 解决内存泄露问题
+5. 更换经纬度显示格式 -->
+
+
+---
+
 ## v1.2.0 (2026-03-13)
 
 ### New Features
@@ -9,7 +27,7 @@
 4. Fixed known bugs
 
 <!-- 1. 增加播放器视频点击放大功能
-2. 增肌问题反馈功能
+2. 增加问题反馈功能
 3. 增加GA4数据统计
 4. 修复已知bug -->
 
