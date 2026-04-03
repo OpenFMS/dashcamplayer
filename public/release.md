@@ -1,6 +1,23 @@
 # Release Notes
 
-## v1.2.1 (2026-03-27)
+## v1.2.2 (2026-04-03)
+
+### New Features
+1. Support independent audio selection for multi-channel video playback
+2. Faster video startup speed 
+3. Support screenshot functionality even when video is in fullscreen mode
+4. Adjust multilingual display settings
+
+
+<!-- 1. 多路视频播放可以单独选择声音播放
+2. 视频开播速度增快
+3. 视频全屏后支持截图操作
+4. 多语言显示调整 -->
+
+
+---
+
+## v1.2.1 (2026-03-27) 
 
 ### New Features
 1. Fix long loading time for single video playback on low-performance PCs
