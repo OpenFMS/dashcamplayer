@@ -1,5 +1,23 @@
 # Release Notes
 
+## v1.2.6 (2026-09-23)
+
+### New Features
+1. Support playback of pre-allocated video files for MapGoo Recorder
+2. Add default loading and display of USB drive information
+3. Add adaptive channels for multi-stream playback
+4. Fix known bugs
+
+
+<!-- 1. 支持麦谷录像预分配文件视频播放
+2. 新增默认读取显示U盘信息
+3. 多路播放增加自适应通道
+4. 修复已知问题 -->
+
+
+---
+
+
 ## v1.2.2 (2026-04-03)
 
 ### New Features
