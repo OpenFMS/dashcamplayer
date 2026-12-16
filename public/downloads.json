@@ -1,24 +1,24 @@
 {
-  "version": "1.2.6",
-  "releaseDate": "2026-09-23",
+  "version": "1.2.7",
+  "releaseDate": "2026-12-16",
   "releaseNotes": "",
   "downloads": {
     "macos_arm64": {
-      "url": "https://mgholiday.oss-cn-shenzhen.aliyuncs.com/player/mac-arm64/DashCamPlayer-1.2.6-mac-arm64.dmg",
+      "url": "https://mgholiday.oss-cn-shenzhen.aliyuncs.com/player/mac-arm64/DashCamPlayer-1.2.7-mac-arm64.dmg",
       "label": "macOS (Apple Silicon)",
-      "fileName": "DashCamPlayer-1.2.6-mac-arm64.dmg",
+      "fileName": "DashCamPlayer-1.2.7-mac-arm64.dmg",
       "size": "123.2 MB"
     },
     "macos_x64": {
-      "url": "https://mgholiday.oss-cn-shenzhen.aliyuncs.com/player/mac-x64/DashCamPlayer-1.2.6-mac-x64.dmg",
+      "url": "https://mgholiday.oss-cn-shenzhen.aliyuncs.com/player/mac-x64/DashCamPlayer-1.2.7-mac-x64.dmg",
       "label": "macOS (Intel)",
-      "fileName": "DashCamPlayer-1.2.6-mac-x64.dmg",
-      "size": "129.6 MB"
+      "fileName": "DashCamPlayer-1.2.7-mac-x64.dmg",
+      "size": "129.7 MB"
     },
     "windows": {
-      "url": "https://mgholiday.oss-cn-shenzhen.aliyuncs.com/player/DashCamPlayer-1.2.6-win.exe",
+      "url": "https://mgholiday.oss-cn-shenzhen.aliyuncs.com/player/DashCamPlayer-1.2.7-win.exe",
       "label": "Windows",
-      "fileName": "DashCamPlayer-1.2.6-win.exe",
+      "fileName": "DashCamPlayer-1.2.7-win.exe",
       "size": "195.9 MB"
     }
   }

@@ -1,5 +1,16 @@
 # Release Notes
 
+## v1.2.7 (2026-12-16)
+
+### New Features
+1. Added support for converting video files to MP4 format
+
+
+<!-- 1. 新增支持视频文件转为MP4格式 -->
+
+
+---
+
 ## v1.2.6 (2026-09-23)
 
 ### New Features
@@ -16,7 +27,6 @@
 
 
 ---
-
 
 ## v1.2.2 (2026-04-03)
 
